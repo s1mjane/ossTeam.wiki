@@ -8,4 +8,4 @@ _개발자 : 21900201 김채은 & 21900412 심재인_
 </p>
 
 ### 목차
-* [0. Home]
+* [0. Home](https://github.com/s1mjane/ossTeam/wiki)
