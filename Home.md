@@ -17,7 +17,7 @@
 * [프로젝트 참여자](https://github.com/s1mjane/ossTeam/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90)
 
 #### 3. version
-* [버전 정보] (https://github.com/s1mjane/ossTeam/wiki/%EB%B2%84%EC%A0%84%EA%B8%B0%EB%A1%9D)
+* [버전 정보](https://github.com/s1mjane/ossTeam/wiki/%EB%B2%84%EC%A0%84%EA%B8%B0%EB%A1%9D)
 
 
 
