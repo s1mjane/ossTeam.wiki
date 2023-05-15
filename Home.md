@@ -1,8 +1,8 @@
 ## 병원 환자 정보 관리 시스템
 
 <p align="left">
-<img src="https://cdn.pixabay.com/photo/2016/06/24/02/35/ehr-1476525_1280.png" alt="hos_tab" height="150">
-<img src="https://www.allrighthosp.kr/uploads/bw1509002/201602/a9358d8df0130ab195f39fea16b0fa78_crop.gif?t=152eea80409" alt="hos" height="150">
+<img src="https://cdn.pixabay.com/photo/2016/06/24/02/35/ehr-1476525_1280.png" alt="hos_tab" height="180">
+<img src="https://www.allrighthosp.kr/uploads/bw1509002/201602/a9358d8df0130ab195f39fea16b0fa78_crop.gif?t=152eea80409" alt="hos" height="180">
 </p>
 
 ### 목차
