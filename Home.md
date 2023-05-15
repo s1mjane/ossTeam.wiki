@@ -19,7 +19,8 @@
 #### 3. version
 * [버전 정보](https://github.com/s1mjane/ossTeam/wiki/%EB%B2%84%EC%A0%84%EA%B8%B0%EB%A1%9D)
 
-#### 4. [KPT(Keep/Problem/Try](https://github.com/s1mjane/ossTeam/wiki/%ED%9A%8C%EA%B3%A0)
+#### 4. 회고
+* [KPT(Keep/Problem/Try)](https://github.com/s1mjane/ossTeam/wiki/%ED%9A%8C%EA%B3%A0)
 
 
 
