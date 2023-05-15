@@ -1,7 +1,7 @@
 ## 병원 환자 정보 관리 시스템
 
-<p align="center">
-  <img src="https://cdn.pixabay.com/photo/2016/06/24/02/35/ehr-1476525_1280.png" alt="hos_tab">
+<p align="left">
+  <img src="https://cdn.pixabay.com/photo/2016/06/24/02/35/ehr-1476525_1280.png" alt="hos_tab" width="500">
 </p>
 
 ### 목차
@@ -18,6 +18,9 @@
 
 #### 3. version
 * [버전 정보](https://github.com/s1mjane/ossTeam/wiki/%EB%B2%84%EC%A0%84%EA%B8%B0%EB%A1%9D)
+
+#### 4. [회고]()
+
 
 
 
