@@ -1,14 +1,3 @@
-<details>
-<summary>📝 Home</summary>
-<div markdown="1">
-<summary>📝 서비스</summary>
-- [[서비스 상세]]
-- [[함수기능]]
-- [[사용 가이드]]
-- [[기술상세]]
-</div>
-</details>
-
 ## 병원 환자 정보 관리 시스템
 
 <p align="left">
